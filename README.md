@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open the local URL on a phone-sized viewport (390×844). Production:
+Open the local URL on a phone-sized viewport (390×844). On Chrome for Android, use **Install app** / **Add to Home screen** for a standalone full-screen launch. Production:
 
 ```bash
 npm run build
